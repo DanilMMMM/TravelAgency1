@@ -1,22 +1,509 @@
-html {
-  font-size: 14px;
+/* Тёмная элегантная цветовая палитра */
+:root {
+    --deep-navy: #0f172a;
+    --navy: #1e293b;
+    --slate: #334155;
+    --light-slate: #475569;
+    --gold: #f59e0b;
+    --gold-light: #fbbf24;
+    --cream: #f8fafc;
+    --light-cream: #f1f5f9;
+    --gradient: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #334155 100%);
+    --gradient-gold: linear-gradient(135deg, #f59e0b 0%, #fbbf24 100%);
+    --gradient-hover: linear-gradient(135deg, #1e293b 0%, #334155 100%);
 }
 
-@media (min-width: 768px) {
-  html {
-    font-size: 16px;
-  }
-}
-
-.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
-  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
-}
-
-html {
-  position: relative;
-  min-height: 100%;
+/* Базовые стили */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
 body {
-  margin-bottom: 60px;
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    line-height: 1.7;
+    color: var(--cream);
+    background: var(--deep-navy);
 }
+
+/* Герой секция с тёмным градиентом */
+.hero-section {
+    background: var(--gradient);
+    color: white;
+    padding: 140px 0;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+    .hero-section::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="rgba(245,158,11,0.1)"><circle cx="50" cy="50" r="2"/></svg>');
+        background-size: 50px 50px;
+    }
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+}
+
+.hero-section h1 {
+    font-size: 3.5rem;
+    font-weight: 800;
+    margin-bottom: 1.5rem;
+    text-shadow: 0 2px 10px rgba(0,0,0,0.3);
+}
+
+.hero-section .lead {
+    font-size: 1.4rem;
+    margin-bottom: 2.5rem;
+    opacity: 0.9;
+    font-weight: 300;
+}
+
+/* Тёмная навигация с золотыми акцентами */
+.navbar {
+    background: var(--navy) !important;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+    padding: 1rem 0;
+    border-bottom: 2px solid var(--gold);
+}
+
+.navbar-brand {
+    font-weight: 800;
+    font-size: 1.6rem;
+    color: var(--gold) !important;
+}
+
+.navbar-nav .nav-link {
+    font-weight: 600;
+    color: var(--cream) !important;
+    margin: 0 0.3rem;
+    padding: 0.7rem 1.2rem !important;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+}
+
+    .navbar-nav .nav-link:hover {
+        color: var(--gold) !important;
+        border-color: var(--gold);
+        background: rgba(245, 158, 11, 0.1);
+        transform: translateY(-2px);
+    }
+
+/* Основные секции */
+.section {
+    padding: 100px 0;
+    position: relative;
+}
+
+    .section::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: radial-gradient(circle at 30% 20%, rgba(245, 158, 11, 0.05) 0%, transparent 50%), radial-gradient(circle at 70% 80%, rgba(15, 23, 42, 0.05) 0%, transparent 50%);
+        z-index: -1;
+    }
+
+.section-dark {
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #0f172a 100%);
+}
+
+.section-gray {
+    background: linear-gradient(135deg, #1e293b 0%, #334155 50%, #1e293b 100%);
+}
+
+.section-light {
+    background: linear-gradient(135deg, #334155 0%, #475569 50%, #334155 100%);
+}
+
+/* Убираем старые фоновые узоры */
+.hero-section::before {
+    display: none;
+}
+
+/* Делаем навигационные ссылки кликабельными */
+.navbar-nav .nav-link {
+    cursor: pointer;
+}
+
+/* Улучшаем карточки услуг */
+.service-card {
+    border: none;
+    border-radius: 16px;
+    background: linear-gradient(145deg, #1e293b 0%, #334155 100%);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.3), inset 0 1px 0 rgba(255,255,255,0.1);
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    margin-bottom: 30px;
+    height: 100%;
+    overflow: hidden;
+    position: relative;
+    border: 1px solid rgba(245, 158, 11, 0.2);
+}
+
+    .service-card::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        height: 3px;
+        background: var(--gradient-gold);
+    }
+
+    .service-card:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 20px 40px rgba(245, 158, 11, 0.25), inset 0 1px 0 rgba(255,255,255,0.1);
+        border-color: var(--gold);
+    }
+
+/* Улучшаем контактные блоки */
+.contact-info {
+    background: linear-gradient(145deg, #1e293b 0%, #334155 100%);
+    border-radius: 16px;
+    padding: 2.5rem;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+    border: 1px solid rgba(245, 158, 11, 0.2);
+    position: relative;
+    overflow: hidden;
+}
+
+    .contact-info::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        height: 3px;
+        background: var(--gradient-gold);
+    }
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 2rem;
+    padding: 1.5rem;
+    border-radius: 12px;
+    background: rgba(15, 23, 42, 0.6);
+    transition: all 0.3s ease;
+    border: 1px solid rgba(245, 158, 11, 0.1);
+    backdrop-filter: blur(10px);
+}
+
+    .contact-item:hover {
+        background: rgba(15, 23, 42, 0.8);
+        border-color: var(--gold);
+        transform: translateX(5px);
+        box-shadow: 0 8px 20px rgba(245, 158, 11, 0.2);
+    }
+
+/* Стильные карточки услуг с золотыми акцентами */
+.service-card {
+    border: none;
+    border-radius: 15px;
+    background: var(--navy);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    transition: all 0.4s ease;
+    margin-bottom: 30px;
+    height: 100%;
+    overflow: hidden;
+    position: relative;
+    border: 1px solid var(--slate);
+}
+
+    .service-card::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        height: 4px;
+        background: var(--gradient-gold);
+    }
+
+    .service-card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 20px 40px rgba(245, 158, 11, 0.2);
+        border-color: var(--gold);
+    }
+
+.service-icon {
+    width: 80px;
+    height: 80px;
+    border-radius: 15px;
+    background: var(--gradient-gold);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 2rem auto 1.5rem;
+    color: var(--navy);
+    font-size: 2rem;
+    transition: all 0.3s ease;
+}
+
+.service-card:hover .service-icon {
+    transform: scale(1.1);
+    box-shadow: 0 10px 25px rgba(245, 158, 11, 0.4);
+}
+
+.service-card .card-body {
+    padding: 0 2rem 2rem;
+    text-align: center;
+}
+
+.service-card .card-title {
+    font-weight: 700;
+    font-size: 1.3rem;
+    margin-bottom: 1rem;
+    color: var(--gold);
+}
+
+.service-card .card-text {
+    color: var(--cream);
+    line-height: 1.7;
+    font-size: 1rem;
+    opacity: 0.8;
+}
+
+/* Контактная информация */
+.contact-info {
+    background: var(--navy);
+    border-radius: 15px;
+    padding: 2.5rem;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+    border: 1px solid var(--slate);
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 2rem;
+    padding: 1.5rem;
+    border-radius: 12px;
+    background: var(--slate);
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+}
+
+    .contact-item:hover {
+        background: var(--light-slate);
+        border-color: var(--gold);
+        transform: translateX(8px);
+    }
+
+.contact-icon {
+    width: 55px;
+    height: 55px;
+    border-radius: 12px;
+    background: var(--gradient-gold);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--navy);
+    font-size: 1.3rem;
+    margin-right: 1.5rem;
+    flex-shrink: 0;
+    transition: all 0.3s ease;
+}
+
+.contact-item:hover .contact-icon {
+    transform: scale(1.1);
+}
+
+.contact-content h5 {
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+    color: var(--gold);
+    font-size: 1.1rem;
+}
+
+.contact-content p {
+    margin: 0;
+    color: var(--cream);
+    font-weight: 500;
+    opacity: 0.9;
+}
+
+/* Карта */
+.map-container {
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+    height: 450px;
+    border: 2px solid var(--gold);
+}
+
+    .map-container iframe {
+        width: 100%;
+        height: 100%;
+        border: none;
+    }
+
+/* Формы */
+.modern-form .form-control {
+    border: 2px solid var(--slate);
+    border-radius: 10px;
+    padding: 15px 20px;
+    margin-bottom: 1.5rem;
+    background: var(--navy);
+    color: var(--cream);
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+    .modern-form .form-control:focus {
+        border-color: var(--gold);
+        background: var(--slate);
+        box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.1);
+        color: var(--cream);
+    }
+
+    .modern-form .form-control::placeholder {
+        color: var(--light-slate);
+    }
+
+.modern-form textarea.form-control {
+    resize: vertical;
+    min-height: 140px;
+}
+
+/* Кнопки */
+.btn-modern {
+    background: var(--gradient-gold);
+    border: none;
+    border-radius: 50px;
+    padding: 15px 35px;
+    font-weight: 700;
+    font-size: 1.1rem;
+    color: var(--navy);
+    transition: all 0.3s ease;
+    box-shadow: 0 10px 30px rgba(245, 158, 11, 0.3);
+}
+
+    .btn-modern:hover {
+        background: var(--gold-light);
+        transform: translateY(-3px);
+        box-shadow: 0 15px 35px rgba(245, 158, 11, 0.4);
+        color: var(--navy);
+    }
+
+/* Подвал */
+.footer {
+    background: var(--deep-navy);
+    color: var(--cream);
+    padding: 4rem 0 2rem;
+    border-top: 2px solid var(--gold);
+}
+
+    .footer h5 {
+        color: var(--gold);
+        font-weight: 700;
+        margin-bottom: 1.5rem;
+        font-size: 1.2rem;
+    }
+
+    .footer ul {
+        list-style: none;
+        padding: 0;
+    }
+
+        .footer ul li {
+            margin-bottom: 0.8rem;
+        }
+
+    .footer a {
+        color: var(--cream);
+        text-decoration: none;
+        transition: all 0.3s ease;
+        opacity: 0.8;
+    }
+
+        .footer a:hover {
+            color: var(--gold);
+            opacity: 1;
+        }
+
+.social-links {
+    display: flex;
+    gap: 1rem;
+}
+
+    .social-links a {
+        width: 45px;
+        height: 45px;
+        border-radius: 10px;
+        background: var(--slate);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: all 0.3s ease;
+        font-size: 1.1rem;
+    }
+
+        .social-links a:hover {
+            background: var(--gradient-gold);
+            transform: translateY(-3px);
+            color: var(--navy);
+        }
+
+/* Адаптивность */
+@media (max-width: 768px) {
+    .hero-section {
+        padding: 100px 0;
+    }
+
+        .hero-section h1 {
+            font-size: 2.5rem;
+        }
+
+    .section {
+        padding: 70px 0;
+    }
+
+    .section-title {
+        font-size: 2.2rem;
+    }
+
+    .contact-item {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .contact-icon {
+        margin-right: 0;
+        margin-bottom: 1rem;
+    }
+
+    .map-container {
+        height: 350px;
+    }
+}
+
+/* Кастомный скроллбар */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--navy);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--gradient-gold);
+    border-radius: 10px;
+}
+
+    ::-webkit-scrollbar-thumb:hover {
+        background: var(--gold-light);
+    }

@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "D:\\313\\Makarenko\\TravelAgency\\TravelAgency.Service\\TravelAgency.Service.csproj": {}
+    "D:\\313\\Макаренко(практика)\\TravelAgency1\\TravelAgency.Service\\TravelAgency.Service.csproj": {}
   },
   "projects": {
-    "D:\\313\\Makarenko\\TravelAgency\\TravelAgency.Domain\\TravelAgency.Domain.csproj": {
+    "D:\\313\\Макаренко(практика)\\TravelAgency1\\TravelAgency.Domain\\TravelAgency.Domain.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\313\\Makarenko\\TravelAgency\\TravelAgency.Domain\\TravelAgency.Domain.csproj",
+        "projectUniqueName": "D:\\313\\Макаренко(практика)\\TravelAgency1\\TravelAgency.Domain\\TravelAgency.Domain.csproj",
         "projectName": "TravelAgency.Domain",
-        "projectPath": "D:\\313\\Makarenko\\TravelAgency\\TravelAgency.Domain\\TravelAgency.Domain.csproj",
-        "packagesPath": "C:\\Users\\makar\\.nuget\\packages\\",
-        "outputPath": "D:\\313\\Makarenko\\TravelAgency\\TravelAgency.Domain\\obj\\",
+        "projectPath": "D:\\313\\Макаренко(практика)\\TravelAgency1\\TravelAgency.Domain\\TravelAgency.Domain.csproj",
+        "packagesPath": "D:\\Users\\tmu7\\.nuget\\packages\\",
+        "outputPath": "D:\\313\\Макаренко(практика)\\TravelAgency1\\TravelAgency.Domain\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\makar\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "D:\\Users\\tmu7\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -26,7 +26,6 @@
         ],
         "sources": {
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
-          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -66,24 +65,24 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.306/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.301/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "D:\\313\\Makarenko\\TravelAgency\\TravelAgency.Service\\TravelAgency.Service.csproj": {
+    "D:\\313\\Макаренко(практика)\\TravelAgency1\\TravelAgency.Service\\TravelAgency.Service.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\313\\Makarenko\\TravelAgency\\TravelAgency.Service\\TravelAgency.Service.csproj",
+        "projectUniqueName": "D:\\313\\Макаренко(практика)\\TravelAgency1\\TravelAgency.Service\\TravelAgency.Service.csproj",
         "projectName": "TravelAgency.Service",
-        "projectPath": "D:\\313\\Makarenko\\TravelAgency\\TravelAgency.Service\\TravelAgency.Service.csproj",
-        "packagesPath": "C:\\Users\\makar\\.nuget\\packages\\",
-        "outputPath": "D:\\313\\Makarenko\\TravelAgency\\TravelAgency.Service\\obj\\",
+        "projectPath": "D:\\313\\Макаренко(практика)\\TravelAgency1\\TravelAgency.Service\\TravelAgency.Service.csproj",
+        "packagesPath": "D:\\Users\\tmu7\\.nuget\\packages\\",
+        "outputPath": "D:\\313\\Макаренко(практика)\\TravelAgency1\\TravelAgency.Service\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\makar\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "D:\\Users\\tmu7\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -92,15 +91,14 @@
         ],
         "sources": {
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
-          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "D:\\313\\Makarenko\\TravelAgency\\TravelAgency.Domain\\TravelAgency.Domain.csproj": {
-                "projectPath": "D:\\313\\Makarenko\\TravelAgency\\TravelAgency.Domain\\TravelAgency.Domain.csproj"
+              "D:\\313\\Макаренко(практика)\\TravelAgency1\\TravelAgency.Domain\\TravelAgency.Domain.csproj": {
+                "projectPath": "D:\\313\\Макаренко(практика)\\TravelAgency1\\TravelAgency.Domain\\TravelAgency.Domain.csproj"
               }
             }
           }
@@ -136,7 +134,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.306/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.301/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

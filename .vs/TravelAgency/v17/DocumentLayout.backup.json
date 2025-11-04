@@ -1,0 +1,173 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\313\\\u041C\u0430\u043A\u0430\u0440\u0435\u043D\u043A\u043E(\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430)\\TravelAgency1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{34A62AC0-CF58-41C5-8FE6-59A33C2FF185}|TravelAgency\\TravelAgency.csproj|d:\\313\\\u043C\u0430\u043A\u0430\u0440\u0435\u043D\u043A\u043E(\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430)\\travelagency1\\travelagency\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{34A62AC0-CF58-41C5-8FE6-59A33C2FF185}|TravelAgency\\TravelAgency.csproj|solutionrelative:travelagency\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34A62AC0-CF58-41C5-8FE6-59A33C2FF185}|TravelAgency\\TravelAgency.csproj|d:\\313\\\u043C\u0430\u043A\u0430\u0440\u0435\u043D\u043A\u043E(\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430)\\travelagency1\\travelagency\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{34A62AC0-CF58-41C5-8FE6-59A33C2FF185}|TravelAgency\\TravelAgency.csproj|solutionrelative:travelagency\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34A62AC0-CF58-41C5-8FE6-59A33C2FF185}|TravelAgency\\TravelAgency.csproj|d:\\313\\\u043C\u0430\u043A\u0430\u0440\u0435\u043D\u043A\u043E(\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430)\\travelagency1\\travelagency\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{34A62AC0-CF58-41C5-8FE6-59A33C2FF185}|TravelAgency\\TravelAgency.csproj|solutionrelative:travelagency\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34A62AC0-CF58-41C5-8FE6-59A33C2FF185}|TravelAgency\\TravelAgency.csproj|d:\\313\\\u043C\u0430\u043A\u0430\u0440\u0435\u043D\u043A\u043E(\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430)\\travelagency1\\travelagency\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{34A62AC0-CF58-41C5-8FE6-59A33C2FF185}|TravelAgency\\TravelAgency.csproj|solutionrelative:travelagency\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34A62AC0-CF58-41C5-8FE6-59A33C2FF185}|TravelAgency\\TravelAgency.csproj|d:\\313\\\u043C\u0430\u043A\u0430\u0440\u0435\u043D\u043A\u043E(\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430)\\travelagency1\\travelagency\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{34A62AC0-CF58-41C5-8FE6-59A33C2FF185}|TravelAgency\\TravelAgency.csproj|solutionrelative:travelagency\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34A62AC0-CF58-41C5-8FE6-59A33C2FF185}|TravelAgency\\TravelAgency.csproj|d:\\313\\\u043C\u0430\u043A\u0430\u0440\u0435\u043D\u043A\u043E(\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430)\\travelagency1\\travelagency\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{34A62AC0-CF58-41C5-8FE6-59A33C2FF185}|TravelAgency\\TravelAgency.csproj|solutionrelative:travelagency\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34A62AC0-CF58-41C5-8FE6-59A33C2FF185}|TravelAgency\\TravelAgency.csproj|d:\\313\\\u043C\u0430\u043A\u0430\u0440\u0435\u043D\u043A\u043E(\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430)\\travelagency1\\travelagency\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34A62AC0-CF58-41C5-8FE6-59A33C2FF185}|TravelAgency\\TravelAgency.csproj|solutionrelative:travelagency\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34A62AC0-CF58-41C5-8FE6-59A33C2FF185}|TravelAgency\\TravelAgency.csproj|d:\\313\\\u043C\u0430\u043A\u0430\u0440\u0435\u043D\u043A\u043E(\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430)\\travelagency1\\travelagency\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{34A62AC0-CF58-41C5-8FE6-59A33C2FF185}|TravelAgency\\TravelAgency.csproj|solutionrelative:travelagency\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34A62AC0-CF58-41C5-8FE6-59A33C2FF185}|TravelAgency\\TravelAgency.csproj|d:\\313\\\u043C\u0430\u043A\u0430\u0440\u0435\u043D\u043A\u043E(\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430)\\travelagency1\\travelagency\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{34A62AC0-CF58-41C5-8FE6-59A33C2FF185}|TravelAgency\\TravelAgency.csproj|solutionrelative:travelagency\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "D:\\313\\\u041C\u0430\u043A\u0430\u0440\u0435\u043D\u043A\u043E(\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430)\\TravelAgency1\\TravelAgency\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "TravelAgency\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "D:\\313\\\u041C\u0430\u043A\u0430\u0440\u0435\u043D\u043A\u043E(\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430)\\TravelAgency1\\TravelAgency\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "TravelAgency\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAYAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-04T13:41:56.964Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "D:\\313\\\u041C\u0430\u043A\u0430\u0440\u0435\u043D\u043A\u043E(\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430)\\TravelAgency1\\TravelAgency\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "TravelAgency\\Views\\_ViewStart.cshtml",
+              "ToolTip": "D:\\313\\\u041C\u0430\u043A\u0430\u0440\u0435\u043D\u043A\u043E(\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430)\\TravelAgency1\\TravelAgency\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "TravelAgency\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-04T13:41:29.574Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "D:\\313\\\u041C\u0430\u043A\u0430\u0440\u0435\u043D\u043A\u043E(\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430)\\TravelAgency1\\TravelAgency\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "TravelAgency\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "D:\\313\\\u041C\u0430\u043A\u0430\u0440\u0435\u043D\u043A\u043E(\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430)\\TravelAgency1\\TravelAgency\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "TravelAgency\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBAAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-04T13:40:40.88Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\313\\\u041C\u0430\u043A\u0430\u0440\u0435\u043D\u043A\u043E(\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430)\\TravelAgency1\\TravelAgency\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "TravelAgency\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\313\\\u041C\u0430\u043A\u0430\u0440\u0435\u043D\u043A\u043E(\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430)\\TravelAgency1\\TravelAgency\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "TravelAgency\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAuwA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T13:37:04.522Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "site.js",
+              "DocumentMoniker": "D:\\313\\\u041C\u0430\u043A\u0430\u0440\u0435\u043D\u043A\u043E(\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430)\\TravelAgency1\\TravelAgency\\wwwroot\\js\\site.js",
+              "RelativeDocumentMoniker": "TravelAgency\\wwwroot\\js\\site.js",
+              "ToolTip": "D:\\313\\\u041C\u0430\u043A\u0430\u0440\u0435\u043D\u043A\u043E(\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430)\\TravelAgency1\\TravelAgency\\wwwroot\\js\\site.js",
+              "RelativeToolTip": "TravelAgency\\wwwroot\\js\\site.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-11-04T13:34:32.983Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "site.css",
+              "DocumentMoniker": "D:\\313\\\u041C\u0430\u043A\u0430\u0440\u0435\u043D\u043A\u043E(\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430)\\TravelAgency1\\TravelAgency\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "TravelAgency\\wwwroot\\css\\site.css",
+              "ToolTip": "D:\\313\\\u041C\u0430\u043A\u0430\u0440\u0435\u043D\u043A\u043E(\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430)\\TravelAgency1\\TravelAgency\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "TravelAgency\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAALUAAAAAAAAAAAAgwMIAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-11-04T13:33:19.633Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\313\\\u041C\u0430\u043A\u0430\u0440\u0435\u043D\u043A\u043E(\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430)\\TravelAgency1\\TravelAgency\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "TravelAgency\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\313\\\u041C\u0430\u043A\u0430\u0440\u0435\u043D\u043A\u043E(\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430)\\TravelAgency1\\TravelAgency\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "TravelAgency\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-04T13:27:57.652Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\313\\\u041C\u0430\u043A\u0430\u0440\u0435\u043D\u043A\u043E(\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430)\\TravelAgency1\\TravelAgency\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "TravelAgency\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\313\\\u041C\u0430\u043A\u0430\u0440\u0435\u043D\u043A\u043E(\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430)\\TravelAgency1\\TravelAgency\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "TravelAgency\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAGUAAAAAAAAAAAAqwHcAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-04T13:25:58.898Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "D:\\313\\\u041C\u0430\u043A\u0430\u0440\u0435\u043D\u043A\u043E(\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430)\\TravelAgency1\\TravelAgency\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "TravelAgency\\Views\\_ViewImports.cshtml",
+              "ToolTip": "D:\\313\\\u041C\u0430\u043A\u0430\u0440\u0435\u043D\u043A\u043E(\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430)\\TravelAgency1\\TravelAgency\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "TravelAgency\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-04T13:23:29.615Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
